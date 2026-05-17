@@ -1,0 +1,226 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+.header{
+background:black;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.container{
+
+display:grid;
+background-color: black;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+padding:30px;
+}
+
+.card{
+
+box-shadow:
+0 0 10px gray;
+
+padding:15px;
+
+border-radius:10px;
+}
+
+.card img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+.card h2{
+margin:10px 0;
+}
+
+.footer{
+
+background:black;
+color:white;
+
+text-align:center;
+
+padding:25px;
+margin-top:40px;
+
+}
+
+.addBox{
+
+display:flex;
+justify-content:center;
+gap:10px;
+
+padding:30px;
+
+}
+
+input{
+
+padding:10px;
+width:250px;
+
+}
+
+button{
+
+padding:10px 20px;
+cursor:pointer;
+
+}
+.card{
+box-shadow:0 0 10px gray;
+padding:15px;
+border-radius:10px;
+cursor:pointer;
+
+transition:all .4s ease;
+
+background:white;
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 15px 30px rgba(0,0,0,.3);
+
+}
+
+.card img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+
+border-radius:10px;
+
+transition:.4s;
+}
+
+.card:hover img{
+
+transform:scale(1.05);
+
+}
+
+.card h2{
+
+transition:.3s;
+
+}
+
+.card:hover h2{
+
+transform:scale(1.05);
+
+}
+button{
+padding:10px 20px;
+cursor:pointer;
+border:none;
+
+transition:.3s;
+}
+
+button:hover{
+background-color: yellow;
+transform:scale(1.1);
+
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+transition:.3s;
+}
+
+nav a:hover{
+
+color:yellow;
+
+}
+nav a{
+color:white;
+text-decoration:none;
+margin:10px;
+padding:8px 15px;
+border-radius:8px;
+
+transition:all .3s ease;
+}
+
+nav a:hover{
+
+background:yellow;
+
+color:black;
+
+transform:translateY(-3px);
+
+box-shadow:0 5px 15px rgba(255,255,255,.4);
+
+}
+.header h1{
+cursor:pointer;
+transition:.3s;
+}
+
+.header h1:hover{
+
+transform:scale(1.1);
+
+color:yellow;
+
+}
+.card{
+box-shadow:0 0 10px gray;
+padding:15px;
+border-radius:10px;
+cursor:pointer;
+background:white;
+
+transition:all .4s ease;
+border:2px solid transparent;
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+background:yellow;
+
+border-color:gold;
+
+box-shadow:0 15px 30px rgba(255,215,0,.7);
+
+}
+.card:hover h2,
+.card:hover p{
+
+color:black;
+
+}
